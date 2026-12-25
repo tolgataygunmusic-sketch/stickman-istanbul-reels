@@ -1,0 +1,12 @@
+node_modules/
+dist/
+out/
+deliverables/
+.env
+.env.local
+.DS_Store
+.agents/
+.claude/
+agent/
+skills-lock.json
+*.log

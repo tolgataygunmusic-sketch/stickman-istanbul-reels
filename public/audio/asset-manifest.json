@@ -1,0 +1,24 @@
+{
+  "project": "channel-01-dracula-01",
+  "voice_provider": "Built-in speech synthesis in this conversation",
+  "voice_id": "voice-01",
+  "elevenlabs_used": false,
+  "assets": [
+    {"file": "public/audio/vo/segment-01.mp3", "source": "Built-in speech synthesis", "license": "Generated for this project", "use": "English narration segment 1"},
+    {"file": "public/audio/vo/segment-02.mp3", "source": "Built-in speech synthesis", "license": "Generated for this project", "use": "English narration segment 2"},
+    {"file": "public/audio/vo/segment-03.mp3", "source": "Built-in speech synthesis", "license": "Generated for this project", "use": "English narration segment 3"},
+    {"file": "public/audio/vo/segment-04.mp3", "source": "Built-in speech synthesis", "license": "Generated for this project", "use": "English narration segment 4"},
+    {"file": "public/audio/vo/segment-05.mp3", "source": "Built-in speech synthesis", "license": "Generated for this project", "use": "English narration segment 5"},
+    {"file": "public/audio/vo/segment-06.mp3", "source": "Built-in speech synthesis", "license": "Generated for this project", "use": "English narration segment 6"},
+    {"file": "public/audio/vo/segment-07.mp3", "source": "Built-in speech synthesis", "license": "Generated for this project", "use": "English narration segment 7"},
+    {"file": "public/audio/sfx/footstep-a.wav", "source": "Original NumPy/SciPy synthesis", "license": "Original project asset", "use": "Foot contact A"},
+    {"file": "public/audio/sfx/footstep-b.wav", "source": "Original NumPy/SciPy synthesis", "license": "Original project asset", "use": "Foot contact B"},
+    {"file": "public/audio/sfx/knock.wav", "source": "Original NumPy/SciPy synthesis", "license": "Original project asset", "use": "Door knocks"},
+    {"file": "public/audio/sfx/breath.wav", "source": "Original NumPy/SciPy synthesis", "license": "Original project asset", "use": "Breath behind door"},
+    {"file": "public/audio/sfx/door-creak.wav", "source": "Original NumPy/SciPy synthesis", "license": "Original project asset", "use": "Door opening"},
+    {"file": "public/audio/sfx/whoosh.wav", "source": "Original NumPy/SciPy synthesis", "license": "Original project asset", "use": "Transitions"},
+    {"file": "public/audio/sfx/cloth.wav", "source": "Original NumPy/SciPy synthesis", "license": "Original project asset", "use": "Character movement"},
+    {"file": "public/audio/final-mix.wav", "source": "Local audio mix", "license": "Original project asset", "use": "Remotion soundtrack"},
+    {"file": "public/fonts/Poppins-SemiBold.ttf", "source": "Google Fonts / Poppins Project", "license": "SIL Open Font License 1.1", "use": "English captions"}
+  ]
+}

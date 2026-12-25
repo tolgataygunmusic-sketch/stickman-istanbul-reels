@@ -6,7 +6,8 @@ Dikey 2D stickman animasyon kısa filmleri için Remotion üretim projesi.
 
 - `channels/`: Kanal şablonları ve video brief dosyaları
 - Channel 01: `Dracula` örneği, özgün senaryo ve tamamlanmış test videosu
-- İstanbul konsepti: beyaz başlı, kulaklıklı stickman karakteri ve detaylı şehir sahneleri için uyarlama
+- Channel 02: `IstanbulTest` compositonu, kulaklıklı stickman karakteri ve tramvay test sahnesi
+- Kanal stil kılavuzu: `channels/channel-02-style-guide.md`
 
 ## Teknik özellikler
 
@@ -31,6 +32,8 @@ Render ve doğrulama:
 ```bash
 npm run render:reel
 npm run validate
+npm run render:istanbul
+npm run validate:istanbul
 ```
 
 Timeline ve ses karışımı yeniden üretilecekse ayrıca `ffprobe`, `ffmpeg` ve Python 3 ile NumPy/SciPy gerekir:

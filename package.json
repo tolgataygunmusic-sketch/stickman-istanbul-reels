@@ -30,7 +30,11 @@
     "timeline": "node scripts/build-timeline.mjs",
     "audio": "python3 scripts/synthesize_and_mix.py",
     "render:reel": "remotion render StickmanReel out/final-reel.mp4",
-    "validate": "node scripts/validate-output.mjs"
+    "validate": "node scripts/validate-output.mjs",
+    "timeline:istanbul": "node scripts/build-istanbul-timeline.mjs",
+    "audio:istanbul": "python3 scripts/synthesize_istanbul_audio.py",
+    "render:istanbul": "remotion render IstanbulTest out/istanbul-test.mp4",
+    "validate:istanbul": "node scripts/validate-output.mjs out/istanbul-test.mp4"
   },
   "allowScripts": {
     "esbuild": false
